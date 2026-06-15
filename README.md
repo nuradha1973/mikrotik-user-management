@@ -7,6 +7,6 @@
  * - Real-time Network Traffic Monitoring (HTML5 Canvas)
  * - Hybrid Response Parser (Resolves 0% CPU/RAM/Uptime bug on ROS v7 REST API)
  * - Dual Mode Transporter (cURL with stream context fallback if php_curl is disabled)
- * @author Ken Dedes (GC Network Labs) - https://gcnetwork.my.id
+ * @author Ken Dedes (GC Network Labs) - https://www.gcnetwork.my.id
  * @version 1.2.2
  */
